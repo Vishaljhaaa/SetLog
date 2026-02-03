@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hypertrophy Logbook</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-title">Hypertrophy Logbook</div>
+        <div class="brand-sub">RIR-driven training log for advanced lifters</div>
+      </div>
+      <div class="header-actions">
+        <button class="tab-btn is-active" data-tab="program">Program</button>
+        <button class="tab-btn" data-tab="log">Workout</button>
+        <button class="tab-btn" data-tab="progress">Progress</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="tab-program" class="tab-panel is-active">
+        <div class="panel-header">
+          <h2>Program Builder</h2>
+          <div class="panel-note">Edit without losing past logs. Changes apply to future workouts only.</div>
+        </div>
+        <div id="program-root"></div>
+      </section>
+
+      <section id="tab-log" class="tab-panel">
+        <div class="panel-header">
+          <h2>Workout Logging</h2>
+          <div class="panel-note">Fast set-level logging with RIR, rest timer, and quick copy.</div>
+        </div>
+        <div class="log-layout">
+          <div class="log-main" id="log-root"></div>
+          <aside class="rest-card" id="rest-root"></aside>
+        </div>
+      </section>
+
+      <section id="tab-progress" class="tab-panel">
+        <div class="panel-header">
+          <h2>Progress Comparison</h2>
+          <div class="panel-note">Compare the latest workout to the previous run of the same day.</div>
+        </div>
+        <div id="progress-root"></div>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
